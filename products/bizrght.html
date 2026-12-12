@@ -362,7 +362,13 @@
     </div>
     <div class="bz-start-media reveal">
       <figure class="bz-frame bz-frame--phone"><img src="../images/bizrght/bizrght-phone-new-receipt.webp" srcset="../images/bizrght/bizrght-phone-new-receipt-360.webp 360w, ../images/bizrght/bizrght-phone-new-receipt.webp 540w" sizes="240px" width="540" height="1200" alt="BizRght New Receipt screen on a phone showing the first section, Customer, with a Walk-in Customer selector, customer name and phone fields, and a bottom bar with the tax and total amounts, Cancel and Save Receipt buttons" loading="lazy" decoding="async"><figcaption>The New Receipt screen on a phone.</figcaption></figure>
-      <!-- REPLACEMENT VIDEO PENDING: the earlier receipt creation video was withdrawn (it showed personal details). Do not restore it. When the new recording arrives, re-add a figure in this position using the same pattern: figure.bz-frame.bz-frame--phone.bz-frame--video > video[controls preload="none" playsinline width height poster] + source + figcaption. -->
+      <figure class="bz-frame bz-frame--phone bz-frame--video">
+          <video controls preload="none" playsinline width="284" height="642" poster="../images/bizrght/bizrght-phone-receipt-poster.webp" title="Creating and sharing a receipt in BizRght on a phone" aria-label="Screen recording on a phone: creating a receipt in BizRght, saving it, choosing a design, downloading and sharing the finished receipt">
+            <source src="../videos/bizrght-phone-receipt-creation-sharing.mp4" type="video/mp4">
+            Your browser doesn’t support embedded video. <a class="sl-link" href="../videos/bizrght-phone-receipt-creation-sharing.mp4">Download the receipt creation video</a> instead.
+          </video>
+          <figcaption><strong>Video:</strong> creating a receipt and sharing it (about 2½ minutes, with audio — press play to start).</figcaption>
+        </figure>
     </div>
   </div>
 </section>
@@ -375,31 +381,78 @@
       <h2 class="h2">Choose the plan that fits your business.</h2>
       <p class="lede" style="margin-top:14px;">BizRght has four plans: Free, Starter, Business and Enterprise. Your current plan and remaining documents appear on your dashboard under Plan &amp; Usage, and you can manage your plan from Subscription inside the application.</p>
     </div>
-    <!-- CONFIRM BEFORE PUBLISHING: no verified prices, document allowances, team limits, rollover conditions or template-access limits were available for Starter, Business or Enterprise, so none are published here. Add them to the cards below once confirmed. -->
     <div class="bz-plans">
-      <article class="bz-plan bz-plan--free reveal">
-        <div class="bz-plan-label">Start here</div>
+      <article class="bz-plan reveal">
         <h3>Free</h3>
-        <p class="bz-plan-sub">Available when you set up your business workspace.</p>
-        <ul class="sl-points"><li>Plan name and free-document balance are shown on your dashboard</li><li>Create supported business documents within your plan allowance</li></ul>
+        <p class="bz-plan-price"><strong>UGX 0</strong> <span>per month</span></p>
+        <dl class="bz-plan-rows">
+          <div><dt>Documents</dt><dd>10 a month</dd></div>
+          <div><dt>Document top-ups</dt><dd>Not available</dd></div>
+          <div><dt>Saved custom designs</dt><dd>None</dd></div>
+        </dl><p class="bz-plan-foot">Up to 2 documents can be finalised per day. Your monthly allowance resets at the start of each month, and unused free documents do not carry forward.</p>
       </article>
       <article class="bz-plan reveal">
-        <div class="bz-plan-label">Plan</div>
         <h3>Starter</h3>
-        <p class="bz-plan-sub">Plan details are being confirmed.</p>
-        <p class="bz-tbc">Pricing and allowances for this plan are confirmed inside BizRght under Subscription.</p>
+        <p class="bz-plan-price"><strong>UGX 10,000</strong> <span>per month</span></p>
+        <dl class="bz-plan-rows">
+          <div><dt>Documents</dt><dd>100 a month</dd></div>
+          <div><dt>Document top-ups</dt><dd>Available</dd></div>
+          <div><dt>Saved custom designs</dt><dd>None</dd></div>
+        </dl>
       </article>
       <article class="bz-plan reveal">
-        <div class="bz-plan-label">Plan</div>
         <h3>Business</h3>
-        <p class="bz-plan-sub">Plan details are being confirmed.</p>
-        <p class="bz-tbc">Pricing and allowances for this plan are confirmed inside BizRght under Subscription.</p>
+        <p class="bz-plan-price"><strong>UGX 30,000</strong> <span>per month</span></p>
+        <dl class="bz-plan-rows">
+          <div><dt>Documents</dt><dd>500 a month</dd></div>
+          <div><dt>Document top-ups</dt><dd>Available</dd></div>
+          <div><dt>Saved custom designs</dt><dd>1 per document category</dd></div>
+        </dl>
       </article>
       <article class="bz-plan reveal">
-        <div class="bz-plan-label">Plan</div>
         <h3>Enterprise</h3>
-        <p class="bz-plan-sub">Plan details are being confirmed.</p>
-        <p class="bz-tbc">Pricing and allowances for this plan are confirmed inside BizRght under Subscription.</p>
+        <p class="bz-plan-price"><strong>UGX 50,000</strong> <span>per month</span></p>
+        <dl class="bz-plan-rows">
+          <div><dt>Documents</dt><dd>1,000 a month</dd></div>
+          <div><dt>Document top-ups</dt><dd>Available</dd></div>
+          <div><dt>Saved custom designs</dt><dd>3 per document category</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <div class="bz-info-grid">
+      <article class="bz-info reveal" id="top-ups">
+        <h3>Need more documents? Add a top-up.</h3>
+        <p>Starter, Business and Enterprise customers can buy extra documents in top-up packages. Free plan users are not eligible for paid top-ups. You can buy the same package as often as you need.</p>
+        <div class="bz-pack-cols">
+          <div><h4>Starter</h4><ul class="bz-packs"><li><span>20 documents</span><strong>UGX 2,000</strong><em>Monthly</em></li><li><span>50 documents</span><strong>UGX 5,000</strong><em>Monthly</em></li><li><span>100 documents</span><strong>UGX 10,000</strong><em>Quarterly</em></li><li><span>150 documents</span><strong>UGX 15,000</strong><em>Quarterly</em></li><li><span>150 documents</span><strong>UGX 15,000</strong><em>Yearly</em></li></ul></div>
+          <div><h4>Business</h4><ul class="bz-packs"><li><span>100 documents</span><strong>UGX 10,000</strong></li><li><span>250 documents</span><strong>UGX 20,000</strong></li></ul></div>
+          <div><h4>Enterprise</h4><ul class="bz-packs"><li><span>250 documents</span><strong>UGX 20,000</strong></li><li><span>500 documents</span><strong>UGX 35,000</strong></li></ul></div>
+        </div>
+        <ul class="sl-points">
+          <li>Top-up documents stay available until you use them. They don’t expire at the end of a subscription period, and they don’t extend your subscription.</li>
+          <li>When you have more than one top-up, the oldest purchased documents are used first.</li>
+        </ul>
+      </article>
+
+      <article class="bz-info reveal" id="custom-designs">
+        <h3>Saved custom designs</h3>
+        <p>Saved customisable designs are available on Business and Enterprise only. The limit applies to each document category separately, not across your whole account.</p>
+        <ul class="sl-points">
+          <li><strong>Business:</strong> 1 saved customisable design per document category. For example, one customised invoice, one customised receipt and one customised delivery note.</li>
+          <li><strong>Enterprise:</strong> 3 saved customisable designs per document category.</li>
+          <li><strong>Free and Starter:</strong> no saved custom designs.</li>
+        </ul>
+      </article>
+
+      <article class="bz-info reveal" id="upgrading">
+        <h3>Upgrading your plan</h3>
+        <ul class="sl-points">
+          <li>You pay the full price of the new subscription. There are no prorated upgrade charges.</li>
+          <li>Unused paid document credits from your previous subscription carry forward.</li>
+          <li>The full document allowance of the new subscription is added.</li>
+          <li>The privileges of your new plan become available after your payment is confirmed.</li>
+        </ul>
       </article>
     </div>
   </div>
@@ -426,7 +479,7 @@
       <div class="faq-item"><button class="faq-q">Can I add employees? <span class="plus">+</span></button><div class="faq-a"><p>Yes. As the business owner you can invite team members to your BizRght workspace. Invitations are shared as a link.</p></div></div>
       <div class="faq-item"><button class="faq-q">Can I control what employees can access? <span class="plus">+</span></button><div class="faq-a"><p>Yes. You can assign roles, such as manager, staff member or viewer, to control what each person can access and do.</p></div></div>
       <div class="faq-item"><button class="faq-q">Do I need to add all my products and customers before creating a document? <span class="plus">+</span></button><div class="faq-a"><p>No. Adding customers and products or services is optional. You can create a document straight away and add them later.</p></div></div>
-      <div class="faq-item"><button class="faq-q">How do I choose a plan? <span class="plus">+</span></button><div class="faq-a"><p>Start with the Free plan. You can see your current plan and remaining documents on your dashboard, and manage your plan from the Subscription area inside BizRght. Plan details are confirmed there.</p></div></div>
+      <div class="faq-item"><button class="faq-q">How do I choose a plan? <span class="plus">+</span></button><div class="faq-a"><p>Start with the Free plan, which includes 10 documents a month. If you need more, Starter, Business and Enterprise include 100, 500 and 1,000 documents a month, and Business and Enterprise also offer saved custom designs. You can see your current plan and remaining documents on your dashboard and manage your plan from the Subscription area inside BizRght.</p></div></div>
     </div>
   </div>
 </section>
