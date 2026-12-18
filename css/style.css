@@ -1270,3 +1270,9 @@ html { scroll-padding-top:84px; }
   .awards-card { padding:12px 4px 10px; }
   .awards-cat { font-size:11.5px; }
 }
+
+/* Insights listing: cover thumbnail for the TechBehemoths winner article (Dec 2026) */
+.pillar-cover { display:block; width:100%; max-width:320px; margin-bottom:14px; }
+.pillar-cover img { display:block; width:100%; height:auto; aspect-ratio:16 / 9; object-fit:cover; border-radius:var(--radius); border:1px solid var(--line); }
+.article-body--feature ul { list-style:disc; padding-left:22px; }
+.article-body--feature ul li::marker { color:var(--gold); }
