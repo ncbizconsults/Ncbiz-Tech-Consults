@@ -240,30 +240,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
 });
 
-/* ---- Event tracking helper (safe to call before GA4 loads) ---- */
+/* ---- Event tracking helper ----
+   GA4 (Measurement ID G-BMB9Z9KQSL) is loaded once, by the Google tag snippet in the <head> of every page.
+   That snippet also defines gtag() and records page views, so nothing here loads or configures GA again.
+   trackEvent() is kept for optional custom events and is safe to call at any time. */
 window.dataLayer = window.dataLayer || [];
-function gtag() { dataLayer.push(arguments); }
+window.gtag = window.gtag || function () { dataLayer.push(arguments); };
 function trackEvent(name, params) {
-  if (typeof gtag !== 'undefined') gtag('event', name, params || {});
-}
-
-/* ---- GA4 measurement ID — NOT YET CONFIRMED ----
-   No analytics script loads until a verified ID is supplied.
-   To activate: set GA_MEASUREMENT_ID below to the confirmed ID,
-   nothing else in this file needs to change. */
-var GA_MEASUREMENT_ID = null; // e.g. 'G-XXXXXXXXXX' once confirmed
-
-function loadGA4() {
-  if (!GA_MEASUREMENT_ID) return; // tracking calls above still work locally, just don't send anywhere
-  var s = document.createElement('script');
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
-  s.async = true;
-  document.head.appendChild(s);
-  gtag('js', new Date());
-  gtag('config', GA_MEASUREMENT_ID);
-}
-if (document.readyState === 'complete') {
-  loadGA4();
-} else {
-  window.addEventListener('load', loadGA4);
+  if (typeof gtag === 'function') gtag('event', name, params || {});
 }
